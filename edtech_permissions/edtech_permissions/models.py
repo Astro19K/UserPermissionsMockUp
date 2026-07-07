@@ -51,4 +51,4 @@ class UserFacilityMapping(models.Model):
         return f"{self.user.username} - {self.facility.name}"
 
 class AssessmentReport(models.Model):
-
+    pass
